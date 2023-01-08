@@ -15,7 +15,7 @@ template-Repo Wiki
 - [Security](https://github.com/devtobi/template-repo/blob/master/SECURITY.md)
 - [License](https://github.com/devtobi/template-repo/blob/master/LICENSE)
 
-## Product Vision
+## [[Product Vision]]
 - [[Description of Core Essence]]
 - [[Cost Estimates]]
 - [[Staffing Estimates]]
@@ -23,13 +23,13 @@ template-Repo Wiki
 - [[Risks]]
 - [[Scheduled Milestones]]
 
-## Project Overview
+## [[Project Overview]]
 - [[Contacts]]
 - [[Technologies]]
 - [[Tooling]]
 - [[CI/CD Workflow]]
 
-## Agile Process
+## [[Agile Process]]
 - [[Definition of Ready]]
 - [[Definition of Done]]
 - [[Project Decisions]]
@@ -41,12 +41,12 @@ template-Repo Wiki
   - [[Sprint 1: XX.XX.XXXX]]
   - ...
 
-## Instructions
+## [[Instructions]]
 - [[Epic- & Issue-Boards]]
 - [[Issue- & Pull-Request-Templates]]
 - [[Label Workflow]]
 
-## Operations Documentation
+## [[Operations Documentation]]
 - [[Continuous Integration]]
 - [[Continuous Deployment]]
 - [[Operations Troubleshooting]]
@@ -55,11 +55,18 @@ template-Repo Wiki
   2. [[System 2]]
   3. ...
 
-## Requirements documents
+## [[Requirements Documents]]
+- [[Use Cases]]
+- [[User Stories]]
+- [[UI Prototypes]]
 
+## [[Design Documents]]
+- [[Style Guide]]
+- [[Specific Views]]
+  1. [[View 1]]
+  2. ...
 
-## System and Design Documentation (arc42)
-0. [[About]]
+## [[System and Design Documentation (arc42)]]
 1. [[Introduction & Goals]]
 2. [[Constraints]]
 3. [[Context]]
@@ -75,10 +82,10 @@ template-Repo Wiki
 11. [[Technical Risks]]
 12. [[Glossary]]
 
-## User Documentation
+## [[User Documentation]]
 - [[Reference Manuals]]
 - [[Support Guides]]
 
-## Support Documentation
+## [[Support Documentation]]
 - [[Training Materials]]
 - [[Troubleshooting Guides]]
