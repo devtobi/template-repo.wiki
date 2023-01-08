@@ -79,7 +79,7 @@ template-Repo Wiki
    1. [[ADRXX Template]]
    2. ...
 10. [[Quality Requirements]]
-11. [[Technical Risks]]
+11. [[Risks and Technical Debt]]
 12. [[Glossary]]
 
 ## [[User Documentation]]
