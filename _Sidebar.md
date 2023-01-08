@@ -15,6 +15,16 @@ template-Repo Wiki
 - [Security](https://github.com/devtobi/template-repo/blob/master/SECURITY.md)
 - [License](https://github.com/devtobi/template-repo/blob/master/LICENSE)
 
+## Product Vision
+- [[Description of Core Essence]]
+- [[Cost Estimates]]
+- [[Staffing Estimates]]
+- [[Predicted Benefits]]
+- [[Risks]]
+- [[Scheduled Milestones]]
+
+## Project Overview
+
 ## Agile Process
 - [[Definition of Ready]]
 - [[Definition of Done]]
@@ -30,7 +40,10 @@ template-Repo Wiki
 - [[Issue- & Pull-Request-Templates]]
 - [[Label Workflow]]
 
-## Architecture (arc42)
+## Requirements documents
+
+
+## System Documentation (arc42)
 0. [[About]]
 1. [[Introduction & Goals]]
 2. [[Constraints]]
@@ -43,5 +56,13 @@ template-Repo Wiki
 9. [[Design Decisions]]
    1. [[ADRXX Template]]
 10. [[Quality Requirements]]
-11. [[Risks]]
+11. [[Technical Risks]]
 12. [[Glossary]]
+
+## User Documentation
+- [[Reference Manuals]]
+- [[Support Guides]]
+
+## Support Documentation
+- [[Training Materials]]
+- [[Troubleshooting Guides]]
