@@ -1,0 +1,47 @@
+[[[https://raw.githubusercontent.com/devtobi/template-repo/master/docs/images/logo.svg|alt="Dummy Logo"|height=186px|width=150px]]](https://github.com/devtobi/template-repo)
+
+template-Repo Wiki
+============
+
+- [[Home]] of the Wiki
+- [[Roadmap]]
+- [API Reference](https://www.google.de)
+- [[Glossary]]
+- [[Design documents]]
+- [Contributor Guide](https://github.com/devtobi/template-repo/blob/master/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/devtobi/template-repo/blob/master/CODE_OF_CONDUCT.md)
+- [Support](https://github.com/devtobi/template-repo/blob/master/SUPPORT.md)
+- [Funding](https://github.com/devtobi/template-repo/blob/master/SUPPORT.md)
+- [Security](https://github.com/devtobi/template-repo/blob/master/SECURITY.md)
+- [License](https://github.com/devtobi/template-repo/blob/master/LICENSE)
+
+## Agile Process
+- [[Definition of Ready]]
+- [[Definition of Done]]
+- [[Project Decisions]]
+- [[Technological Decisions]]
+- [[Sprint Reviews]]
+  - [[Sprint 1: XX.XX.XXXX]]
+- [[Sprint Retrospectives]]
+  - [[Sprint 1: XX.XX.XXXX]]
+
+## Instructions
+- [[Epic- & Issue-Boards]]
+- [[Issue- & Pull-Request-Templates]]
+- [[Label Workflow]]
+
+## Architecture (arc42)
+0. [[About]]
+1. [[Introduction & Goals]]
+2. [[Constraints]]
+3. [[Context]]
+4. [[Solution Strategy]]
+5. [[Building Block View]]
+6. [[Runtime View]]
+7. [[Deployment View]]
+8. [[Cross Cutting Concepts]]
+9. [[Design Decisions]]
+   1. [[ADRXX Template]]
+10. [[Quality Requirements]]
+11. [[Risks]]
+12. [[Glossary]]
