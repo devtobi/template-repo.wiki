@@ -24,6 +24,10 @@ template-Repo Wiki
 - [[Scheduled Milestones]]
 
 ## Project Overview
+- [[Contacts]]
+- [[Technologies]]
+- [[Tooling]]
+- [[CI/CD Workflow]]
 
 ## Agile Process
 - [[Definition of Ready]]
@@ -32,18 +36,29 @@ template-Repo Wiki
 - [[Technological Decisions]]
 - [[Sprint Reviews]]
   - [[Sprint 1: XX.XX.XXXX]]
+  - ...
 - [[Sprint Retrospectives]]
   - [[Sprint 1: XX.XX.XXXX]]
+  - ...
 
 ## Instructions
 - [[Epic- & Issue-Boards]]
 - [[Issue- & Pull-Request-Templates]]
 - [[Label Workflow]]
 
+## Operations Documentation
+- [[Continuous Integration]]
+- [[Continuous Deployment]]
+- [[Operations Troubleshooting]]
+- [[External Systems]]
+  1. [[System 1]]
+  2. [[System 2]]
+  3. ...
+
 ## Requirements documents
 
 
-## System Documentation (arc42)
+## System and Design Documentation (arc42)
 0. [[About]]
 1. [[Introduction & Goals]]
 2. [[Constraints]]
@@ -55,6 +70,7 @@ template-Repo Wiki
 8. [[Cross Cutting Concepts]]
 9. [[Design Decisions]]
    1. [[ADRXX Template]]
+   2. ...
 10. [[Quality Requirements]]
 11. [[Technical Risks]]
 12. [[Glossary]]
