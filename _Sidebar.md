@@ -35,10 +35,10 @@ template-Repo Wiki
 - [[Project Decisions]]
 - [[Technological Decisions]]
 - [[Sprint Reviews]]
-  - [[Sprint 1: XX.XX.XXXX]]
+  - [[Review 1: XX.XX.XXXX]]
   - ...
 - [[Sprint Retrospectives]]
-  - [[Sprint 1: XX.XX.XXXX]]
+  - [[Retrospective 1: XX.XX.XXXX]]
   - ...
 
 ## [[Instructions]]
