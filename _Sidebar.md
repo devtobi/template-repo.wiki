@@ -15,7 +15,7 @@ template-Repo Wiki
 - [Security](https://github.com/devtobi/template-repo/blob/master/SECURITY.md)
 - [License](https://github.com/devtobi/template-repo/blob/master/LICENSE)
 
-## [[Product Vision]]
+## Product Vision
 - [[Description of Core Essence]]
 - [[Cost Estimates]]
 - [[Staffing Estimates]]
@@ -23,50 +23,51 @@ template-Repo Wiki
 - [[Risks]]
 - [[Scheduled Milestones]]
 
-## [[Project Overview]]
+## Project Overview
 - [[Contacts]]
 - [[Technologies]]
 - [[Tooling]]
 - [[CI/CD Workflow]]
 
-## [[Agile Process]]
+## Agile Process
 - [[Definition of Ready]]
 - [[Definition of Done]]
 - [[Project Decisions]]
 - [[Technological Decisions]]
-- [[Sprint Reviews]]
+- Sprint Reviews
   - [[Review 1: XX.XX.XXXX]]
   - ...
-- [[Sprint Retrospectives]]
+- Sprint Retrospectives
   - [[Retrospective 1: XX.XX.XXXX]]
   - ...
 
-## [[Instructions]]
+## Instructions
 - [[Epic- & Issue-Boards]]
 - [[Issue- & Pull-Request-Templates]]
 - [[Label Workflow]]
 
-## [[Operations Documentation]]
+## Operations Documentation
 - [[Continuous Integration]]
 - [[Continuous Deployment]]
 - [[Operations Troubleshooting]]
-- [[External Systems]]
+- External Systems
   1. [[System 1]]
   2. [[System 2]]
   3. ...
 
-## [[Requirements Documents]]
+## Requirements Documents
 - [[Use Cases]]
 - [[User Stories]]
 - [[UI Prototypes]]
 
-## [[Design Documents]]
+## Design Documents
 - [[Style Guide]]
-- [[Specific Views]]
+- Specific Views
   1. [[View 1]]
   2. ...
 
-## [[System and Design Documentation (arc42)]]
+## System and Design Documentation (arc42)
+0. [[About]]
 1. [[Introduction & Goals]]
 2. [[Constraints]]
 3. [[Context]]
@@ -75,18 +76,18 @@ template-Repo Wiki
 6. [[Runtime View]]
 7. [[Deployment View]]
 8. [[Cross Cutting Concepts]]
-9. [[Design Decisions]]
+9. Design Decisions
    1. [[ADRXX Template]]
    2. ...
 10. [[Quality Requirements]]
 11. [[Risks and Technical Debt]]
 12. [[Glossary]]
 
-## [[User Documentation]]
+## User Documentation
 - [[Reference Manuals]]
 - [[Support Guides]]
 - [[Release Notes]]
 
-## [[Support Documentation]]
+## Support Documentation
 - [[Training Materials]]
 - [[Troubleshooting Guides]]
