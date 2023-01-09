@@ -68,7 +68,7 @@ template-Repo Wiki
 
 ## System and Design Documentation (arc42)
 0. [[About]]
-1. [[Introduction & Goals]]
+1. [[Introduction and Goals]]
 2. [[Constraints]]
 3. [[Context]]
 4. [[Solution Strategy]]
