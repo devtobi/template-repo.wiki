@@ -1,4 +1,3 @@
-#### Definition of Ready ####
 - The user story contains technically realizable tasks (checkboxes)
 - The user story can be implemented independently of other user stories
 - The user story is comprehensible and fully described for all participants
