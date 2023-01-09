@@ -14,7 +14,7 @@ Hruschka & Dr. Gernot Starke.
 ### Table of contents
 
 0. [About arc42 (this Wiki page)](About)
-1. [Introduction & Goals](Introduction-&-Goals)
+1. [Introduction and Goals](Introduction-and-Goals)
 2. [Constraints](Constraints)
 3. [Context](Context)
 4. [Solution Strategy](Solution-Strategy)
