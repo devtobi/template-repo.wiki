@@ -26,4 +26,4 @@ All technologies are open-source.
 | Continuous Integration / Continuous Deployment | [GitHub Actions](https://docs.gitlab.com/ee/ci/pipelines/) | easy pipeline definition, extensible with plugins | Max | 14.04.2022 |
 | Infrastructure as Code | [Terraform](https://www.terraform.io) | Compatible with AWS provider, open-source, declarative | Max | 21.04.2022 |
 
-Architectural decisions can be found [here](https://github.com/devtobi/template-repo/wiki/Architectural-Decisions).
+Architectural decisions can be found [here](https://github.com/devtobi/template-repo/wiki/Design-Decisions).
