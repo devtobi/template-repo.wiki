@@ -7,7 +7,6 @@ template-Repo Wiki
 - [[Roadmap]]
 - [API Reference](https://www.google.de)
 - [[Glossary]]
-- [[Design documents]]
 - [Contributor Guide](https://github.com/devtobi/template-repo/blob/master/CONTRIBUTING.md)
 - [Code of Conduct](https://github.com/devtobi/template-repo/blob/master/CODE_OF_CONDUCT.md)
 - [Support](https://github.com/devtobi/template-repo/blob/master/SUPPORT.md)
