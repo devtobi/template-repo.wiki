@@ -1,3 +1,34 @@
+This section contains all quality requirements as quality tree with
+scenarios. The most important ones have already been described in
+section 3. (quality goals)
+
+Here you can also capture quality requirements with lesser priority,
+which will not create high risks when they are not fully achieved.
+
+Since quality requirements will have a lot of influence on architectural
+decisions you should know for every stakeholder what is really important
+to them, concrete and measurable.
+
+#### Quality Tree ####
+The quality tree (as defined in ATAM -- Architecture Tradeoff Analysis
+Method) with quality/evaluation scenarios as leafs.
+
+The tree structure with priorities provides an overview for a sometimes
+large number of quality requirements.
+
+The quality tree is a high-level overview of the quality goals and
+requirements:
+
+-   tree-like refinement of the term \"quality\". Use \"quality\" or
+    \"usefulness\" as a root
+-   a mind map with quality categories as main branches
+
+In any case the tree should include links to the scenarios of the
+following section.
+
+PASTE IMAGE OF QUALITY TREE HERE
+
+#### Quality Scenarios ####
 Concretization of (sometimes vague or implicit) quality requirements
 using (quality) scenarios.
 
@@ -22,8 +53,6 @@ Especially when you want to assess your architecture using methods like
 ATAM you need to describe your quality goals (from section 3) more
 precisely down to a level of scenarios that can be discussed and
 evaluated.
-
-PASTE IMAGE OF QUALITY TREE HERE
 
 | ID | Szenario |
 | --- | --- |
