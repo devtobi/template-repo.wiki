@@ -25,7 +25,7 @@ together with black box descriptions of their internal building blocks.
 
 **Level 3** zooms into selected building blocks of level 2, and so on.
 
-### Whitebox Overall System ###
+### Level 1: Whitebox Overall System ###
 
 Here you describe the decomposition of the overall system using the
 following white box template. It contains
@@ -67,6 +67,68 @@ Add description of important interfaces
 | ------ | ------------------------------------------------------------------------|
 | Blackbox 1 | ... |
 
-##### Blackbox 1 #####
+#### Blackbox 1 ####
 
+Here you describe \<black box 1\> according the the following black box
+template:
 
+-   Purpose/Responsibility
+-   Interface(s), when they are not extracted as separate paragraphs.
+    This interfaces may include qualities and performance
+    characteristics.
+-   (Optional) Quality-/Performance characteristics of the black box,
+    e.g.availability, run time behavior, ....
+-   (Optional) directory/file location
+-   (Optional) Fulfilled requirements (if you need traceability to
+    requirements).
+-   (Optional) Open issues/problems/risks
+
+---
+
+##### Purpose / Responsiblity #####
+Add text here
+
+##### Interfaces #####
+Add text here
+
+##### Quality/Performance Characteristics #####
+Add text here
+
+##### Directory/File Location #####
+Add text here
+
+##### Fulfilled Requirements #####
+Add text here
+
+##### Open Issues / Problems / Risks #####
+Add text here
+
+#### Blackbox 2 ####
+...
+
+### Level 2 ###
+
+Here you can specify the inner structure of (some) building blocks from
+level 1 as white boxes.
+
+You have to decide which building blocks of your system are important
+enough to justify such a detailed description. Please prefer relevance
+over completeness. Specify important, surprising, risky, complex or
+volatile building blocks. Leave out normal, simple, boring or
+standardized parts of your system
+
+#### Whitebox 1 ####
+...describes the internal structure of *building block 1*. See Level 1 for reference
+
+#### Whitebox ... ####
+
+### Level 3 ###
+
+Here you can specify the inner structure of (some) building blocks from
+level 2 as white boxes.
+
+When you need more detailed levels of your architecture please copy this
+part of arc42 for additional levels.
+
+#### Whitebox ... ####
+...
