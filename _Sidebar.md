@@ -85,7 +85,8 @@ template-Repo Wiki
 ## User Documentation
 - [[Reference Manuals]]
 - [[Support Guides]]
-- [[Release Notes]]
+- Release Notes
+  - [[Release Notes 1]]
 
 ## Support Documentation
 - [[Training Materials]]
