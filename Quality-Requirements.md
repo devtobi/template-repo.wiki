@@ -54,7 +54,7 @@ ATAM you need to describe your quality goals (from section 3) more
 precisely down to a level of scenarios that can be discussed and
 evaluated.
 
-| ID | Szenario |
+| ID | Scenario |
 | --- | --- |
 | P01 | ... |
 | Us01 | ... |
