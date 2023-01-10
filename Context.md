@@ -36,7 +36,12 @@ Add explanation of external domain interfaces.
 
 ---
 
-ADD HERE
+ADD IMAGE OF BUSINESS CONTEXT HERE
+
+| Item | Explanation |
+| ------ | ------ |
+| Dispatcher (User) | ... |
+| External Data Provider (Third-party system) | ... |
 
 #### Technical Context ####
 
@@ -56,3 +61,10 @@ and input/output.
 Add explanation of technical interfaces.
 
 ---
+
+ADD IMAGE OF TECHNICAL CONTEXT HERE
+
+| Item | Explanation |
+| ------ | ------ |
+| Browser | Gives access to the front-end part of the application using HTTP protocol and renders the GUI |
+| External Data Provider (Third-party system) | Public REST-APIs used to fetch external data |
